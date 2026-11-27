@@ -1,0 +1,1 @@
+{ "name": "minilang", "version": "1.0.0", "description": "A small scripting language with closures, lists, maps and a browser playground.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8600", "repl": "node cli.js" }, "license": "MIT" }

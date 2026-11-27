@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minilang playground</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="brand"><span class="glyph">λ</span> Minilang</div>
+<div class="tools"><select id="ex"></select><button id="theme" aria-label="Toggle theme">◐</button><button id="run" class="go">Run ▸</button></div></header>
+<main><section class="pane"><div class="bar"><span>program</span><em id="count"></em></div><div class="ed"><pre id="gutter"></pre><textarea id="src" spellcheck="false"></textarea></div></section>
+<section class="pane out"><div class="bar"><span>output</span><em id="stat"></em></div><pre id="out"></pre></section></main>
+<script type="module" src="app.js"></script></body></html>
